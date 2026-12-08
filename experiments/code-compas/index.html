@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Programmer's Compass</title>
+  <meta name="description" content="20 statements to discover your programming philosophy: Open vs Closed World, Behavior vs Entity first.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Programmer's Compass">
+  <meta property="og:description" content="Open World or Closed World? Behavior-first or Entity-first? 20 statements to find where you land, from Immutable Map Maximalist to UML Cathedral Builder.">
+  <meta property="og:url" content="https://marianoguerra.github.io/experiments/code-compas/">
+  <meta property="og:image" content="https://marianoguerra.github.io/experiments/code-compas/og.png">
+  <meta property="og:image:width" content="1061">
+  <meta property="og:image:height" content="585">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <!-- Intro -->
+    <section id="screen-intro" class="screen">
+      <header class="hero">
+        <h1>The Programmer's Compass</h1>
+        <p class="subtitle">20 statements to discover your programming philosophy.</p>
+      </header>
+      <div class="results-layout intro-layout">
+        <div class="compass-wrap">
+          <div class="compass" role="img" aria-label="A two-axis compass: Open World to Closed World horizontally, Behavior-centric to Entity-centric vertically, with four quadrants: Functional + Open World (Clojure), Functional + Closed World (Haskell), Object-Oriented + Open World (Smalltalk) and Object-Oriented + Closed World (Java).">
+            <div class="y-label top">Behavior-centric<small>verbs, functions, processes</small></div>
+            <div class="y-label bottom">Entity-centric<small>nouns, objects, models</small></div>
+            <div class="x-label left">Open World<small>evolves, extensible, tolerant</small></div>
+            <div class="x-label right">Closed World<small>fixed model, exhaustive, strict</small></div>
+            <div class="plane quads">
+              <div class="quad q-tl">
+                <h3>Functional<br>+ Open World</h3>
+                <p>Evolve behavior with flexible data</p>
+                <div class="quad-foot"><span class="chip lang">Clojure</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4.5 3-7 8-7 0 4.5-3 7-8 7z"/><path d="M12 14c0-3.5-2-5.5-6.5-5.5 0 3.5 2 5.5 6.5 5.5z"/></svg></div>
+              </div>
+              <div class="quad q-tr">
+                <h3>Functional<br>+ Closed World</h3>
+                <p>Precise behavior with explicit types</p>
+                <div class="quad-foot"><span class="chip lang">Haskell</span><span class="icon lambda" aria-hidden="true">λ</span></div>
+              </div>
+              <div class="quad q-bl">
+                <h3>Object-Oriented<br>+ Open World</h3>
+                <p>Objects that adapt and grow</p>
+                <div class="quad-foot"><span class="chip lang">Smalltalk</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4c4.8 0 8.5 3 8.5 7s-3.7 7-8.5 7c-1 0-2-.1-2.9-.4L4.5 20l1.2-3.6C4.3 15 3.5 13.1 3.5 11c0-4 3.7-7 8.5-7z"/></svg></div>
+              </div>
+              <div class="quad q-br">
+                <h3>Object-Oriented<br>+ Closed World</h3>
+                <p>Explicit models with clear contracts</p>
+                <div class="quad-foot"><span class="chip lang">Java</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/></svg></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="detail axes">
+          <p class="eyebrow">The two axes</p>
+          <div class="axis-block">
+            <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg> Primary Focus</h2>
+            <p class="motto">What do you organize around?</p>
+            <ul>
+              <li><strong>Behavior-centric</strong>: functions, transformations, flows (verbs)</li>
+              <li><strong>Entity-centric</strong>: objects, models, identity (nouns)</li>
+            </ul>
+          </div>
+          <div class="axis-block">
+            <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8c-2.2 0-4 1.8-4 4s1.8 4 4 4c4 0 6-8 10-8 2.2 0 4 1.8 4 4s-1.8 4-4 4c-4 0-6-8-10-8z"/></svg> View of the World</h2>
+            <p class="motto">How do you handle change and uncertainty?</p>
+            <ul>
+              <li><strong>Open World</strong>: assumes evolution, extension and the unexpected</li>
+              <li><strong>Closed World</strong>: assumes a complete model, with explicit, exhaustive definitions</li>
+            </ul>
+          </div>
+          <div class="axis-block">
+            <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8 21h8M4 7h16"/><path d="M7 7l-3 7a3 3 0 0 0 6 0z"/><path d="M17 7l-3 7a3 3 0 0 0 6 0z"/></svg> Key Trade-off</h2>
+            <p class="motto">Continuity across change vs. completeness within a model.</p>
+          </div>
+        </aside>
+      </div>
+      <div class="intro-text">
+        <p>Inspired by the Political Compass, this quiz measures two independent preferences:</p>
+        <ul>
+          <li><strong>Open World ↔ Closed World</strong>: do you favor emergent, extensible structures that accommodate change, or explicit, exhaustive models that enforce correctness?</li>
+          <li><strong>Behavior-first ↔ Entity-first</strong>: do you organize software primarily around functions and transformations, or around objects and their responsibilities?</li>
+        </ul>
+        <p>You'll rate 20 statements, one at a time, from <em>Strongly disagree</em> to <em>Strongly agree</em>. Answer based on how you <em>naturally prefer</em> to design software, not what your current language or employer requires. At the end you'll see where you land on the compass, which of 16 finer-grained regions you fall in, and the languages, concepts and people associated with it.</p>
+        <p class="hint">Takes about 3 minutes. Keyboard: <kbd>1</kbd>–<kbd>5</kbd> to answer, <kbd>←</kbd> to go back.</p>
+      </div>
+      <button id="btn-start" class="btn primary big">Start the quiz</button>
+    </section>
+
+    <!-- Quiz -->
+    <section id="screen-quiz" class="screen" hidden>
+      <div class="progress-row">
+        <span id="progress-label">1 / 20</span>
+        <div class="progress"><div id="progress-bar"></div></div>
+      </div>
+      <div class="question-card">
+        <p class="q-num" id="q-num">Statement 1</p>
+        <h2 id="q-text"></h2>
+        <div class="answers" id="answers"></div>
+      </div>
+      <div class="quiz-nav">
+        <button id="btn-back" class="btn ghost">← Back</button>
+        <button id="btn-quit" class="btn ghost">Start over</button>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section id="screen-results" class="screen" hidden>
+      <header class="hero">
+        <p class="subtitle">Your position</p>
+        <h1 id="r-title"></h1>
+        <p id="r-summary" class="r-summary"></p>
+      </header>
+
+      <div class="results-layout">
+        <div class="compass-wrap">
+          <div class="compass" id="compass">
+            <div class="y-label top">Behavior-centric<small>verbs, functions, processes</small></div>
+            <div class="y-label bottom">Entity-centric<small>nouns, objects, models</small></div>
+            <div class="x-label left">Open World<small>evolves, extensible, tolerant</small></div>
+            <div class="x-label right">Closed World<small>fixed model, exhaustive, strict</small></div>
+            <div class="plane" id="plane">
+              <div class="q-title tl">Functional + Open</div>
+              <div class="q-title tr">Functional + Closed</div>
+              <div class="q-title bl">Object-Oriented + Open</div>
+              <div class="q-title br">Object-Oriented + Closed</div>
+              <div class="dot" id="dot" title="You are here"></div>
+            </div>
+          </div>
+          <p class="compass-hint">Click any region to explore it.</p>
+        </div>
+
+        <aside class="detail" id="detail"></aside>
+      </div>
+
+      <div class="scores">
+        <div class="score">
+          <div class="score-head"><span>Open World</span><span id="s-x-val"></span><span>Closed World</span></div>
+          <div class="bar"><div class="bar-mid"></div><div class="bar-marker" id="s-x"></div></div>
+        </div>
+        <div class="score">
+          <div class="score-head"><span>Behavior-first</span><span id="s-y-val"></span><span>Entity-first</span></div>
+          <div class="bar"><div class="bar-mid"></div><div class="bar-marker" id="s-y"></div></div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btn-share" class="btn primary">Share my result</button>
+        <button id="btn-review" class="btn">Review my answers</button>
+        <button id="btn-restart" class="btn ghost">Take it again</button>
+      </div>
+
+      <div id="review" class="review" hidden></div>
+
+      <details class="method">
+        <summary>How the scoring works</summary>
+        <p>Each dimension has 10 statements, half keyed toward each pole. Responses are scored from −2 to +2 (reverse-coded where needed), summed, and normalized to a −10 to +10 scale. Each quadrant is then split into a 2×2 grid, giving 16 regions: the outer ring holds the stronger preferences, the inner ring the milder ones.</p>
+        <table>
+          <thead><tr><th>Quadrant</th><th>Archetype</th><th>Core preference</th></tr></thead>
+          <tbody>
+            <tr><td>Open + Behavior</td><td>Clojure-style</td><td>Composable transformations over extensible data</td></tr>
+            <tr><td>Closed + Behavior</td><td>Haskell-style</td><td>Precise functions over formally modeled data</td></tr>
+            <tr><td>Open + Entity</td><td>Smalltalk-style</td><td>Adaptable objects and message passing</td></tr>
+            <tr><td>Closed + Entity</td><td>Java-style</td><td>Explicit domain models and object contracts</td></tr>
+          </tbody>
+        </table>
+        <p>The statements are phrased as design preferences rather than language features, so a JavaScript or Python programmer can land anywhere. The languages and people in each region are illustrative associations, not a claim about what any person believes.</p>
+        <p><strong>Caveat:</strong> this is an exploratory questionnaire, not a validated psychometric instrument.</p>
+      </details>
+    </section>
+  </main>
+
+  <dialog id="share-dialog" class="share-dialog">
+    <div class="share-head">
+      <h2>Share your result</h2>
+      <button id="btn-share-close" class="btn ghost" aria-label="Close">✕</button>
+    </div>
+    <img id="share-preview" class="share-preview" alt="Your Programmer's Compass result card">
+    <div class="share-row">
+      <button id="btn-native-share" class="btn primary" hidden>Share…</button>
+      <button id="btn-download" class="btn primary">Download image</button>
+      <button id="btn-copy-img" class="btn">Copy image</button>
+      <button id="btn-copy-link" class="btn">Copy link</button>
+    </div>
+    <p class="share-note">The link reopens this exact result. Attach the image to your post so people see your position right away.</p>
+    <div class="share-text-row">
+      <textarea id="share-text" rows="4" readonly></textarea>
+      <button id="btn-copy-text" class="btn">Copy text</button>
+    </div>
+    <div id="share-links" class="share-row"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
